@@ -1,21 +1,137 @@
 name,category,price,stock
-Teclado Mecanico RGB,Perifericos,59.99,15
-Raton Gaming Optico,Perifericos,34.50,25
-Monitor 27 pulgadas IPS,Pantallas,189.00,8
-Auriculares Inalambricos,Audio,75.00,14
-Alfombrilla XL,Accesorios,14.95,40
-Webcam Full HD 1080p,Video,42.00,18
-Microfono Condensador USB,Audio,65.50,10
-Hub USB-C 7 en 1,Conectividad,29.99,22
-Disco SSD Externo 1TB,Almacenamiento,89.00,12
-Memoria USB 128GB,Almacenamiento,16.50,50
-Soporte Elevador Monitor,Accesorios,24.90,19
-Altavoces Estereo PC,Audio,32.00,16
-Cable HDMI 2.1 2m,Cables,11.99,60
-Adaptador Bluetooth 5.3,Conectividad,9.95,35
-Base Refrigeradora Portatil,Accesorios,27.50,14
-Monitor Curvo 32 pulgadas,Pantallas,279.00,5
-Teclado Inalambrico Compacto,Perifericos,38.00,20
-Raton Ergonomico Vertical,Perifericos,29.50,17
-Tarjeta Memoria MicroSD 256GB,Almacenamiento,24.00,30
-Lampara Barra LED Monitor,Iluminacion,31.99,11
+Servidor NAS Synology DiskStation DS224+ 2 Bahias,Almacenamiento en Red,339.00,4
+Tarjeta Grafica ASUS ROG Strix GeForce RTX 4080 SUPER 16GB,Componentes,1189.00,7
+Ordenador Sobremesa HP Pavilion TP01-3014ns Intel i5 16GB 512GB,Ordenadores Sobremesa,599.00,14
+Ordenador Sobremesa Lenovo IdeaCentre 5 Ryzen 5 16GB 512GB,Ordenadores Sobremesa,549.00,12
+Ordenador Sobremesa Acer Aspire TC-1770 Intel i7 16GB 1TB,Ordenadores Sobremesa,779.00,11
+PC Gaming Montado Ryzen 5 5500 RX 6600 16GB 1TB SSD,Ordenadores Sobremesa,699.00,15
+PC Gaming Montado Intel i5-12400F RTX 4060 16GB 1TB NVMe,Ordenadores Sobremesa,849.00,13
+Mini PC Intel NUC 13 Pro Core i5 16GB 512GB SSD,Ordenadores Sobremesa,489.00,16
+Mini PC ASUS ExpertCenter PN52 Ryzen 5 16GB 512GB,Ordenadores Sobremesa,449.00,12
+Workstation Dell Precision 3660 Tower i7 32GB 1TB NVMe,Ordenadores Sobremesa,1399.00,11
+Portatil Lenovo ThinkPad E16 Gen 1 Intel i5 16GB 512GB,Portatiles,789.00,14
+Portatil HP ProBook 450 G10 Intel i7 16GB 512GB Win11 Pro,Portatiles,929.00,12
+Portatil ASUS Zenbook 14 OLED Ryzen 7 16GB 1TB,Portatiles,899.00,11
+Portatil Acer TravelMate P2 15.6" Intel i5 16GB 512GB,Portatiles,649.00,15
+Portatil MSI Modern 15 H Intel i7 16GB 1TB SSD,Portatiles,749.00,13
+Portatil Gigabyte G5 MF5 Gaming i7 RTX 4060 16GB 1TB,Portatiles,979.00,11
+Chromebook Acer Chromebook 315 15.6" Celeron 8GB 128GB,Portatiles,269.00,18
+Monitor LG UltraGear 24GS60F-B 23.8" IPS FullHD 180Hz,Monitores,149.00,16
+Monitor Samsung Odyssey G3 24" VA FullHD 165Hz,Monitores,139.00,19
+Monitor ASUS ProArt PA248QV 24.1" IPS WUXGA Diseno,Monitores,219.00,12
+Monitor Dell P2422H 23.8" IPS FullHD Ajustable Altura,Monitores,179.00,15
+Monitor HP M24f 23.8" IPS FullHD Ultrafino Plata,Monitores,129.00,20
+Monitor ViewSonic VA2432-H 23.8" IPS FullHD 100Hz,Monitores,94.90,22
+Monitor AOC Q27G2E 27" VA QHD 155Hz Gaming,Monitores,199.00,14
+Monitor BenQ MOBIUZ EX2510S 24.5" IPS FullHD 165Hz,Monitores,189.00,13
+Monitor Philips 27E1N1100A 27" IPS FullHD Altavoces,Monitores,124.90,17
+Soporte Doble Brazo Monitor Articulado Gas 17-32",Accesorios Monitor,49.90,18
+Soporte Pared Fijo Monitor VESA 75x75 y 100x100,Accesorios Monitor,14.90,25
+Filtro Privacidad Magnetico Monitor 24" 16:9,Accesorios Monitor,34.95,15
+Barra Luz LED Monitor BenQ ScreenBar USB,Accesorios Monitor,89.00,12
+Procesador AMD Ryzen 5 4500 3.6GHz Box,Componentes,79.90,20
+Procesador AMD Ryzen 7 7700X 4.5GHz Box AM5,Componentes,299.00,12
+Procesador Intel Core i3-12100F 3.3GHz Box LGA1700,Componentes,89.90,18
+Procesador Intel Core i5-13400F 2.5GHz Box LGA1700,Componentes,184.90,15
+Placa Base Gigabyte A520M K V2 Micro-ATX AM4,Componentes,59.90,22
+Placa Base ASRock B550M Pro4 Micro-ATX AM4,Componentes,99.90,16
+Placa Base ASUS PRIME H610M-K D4 Micro-ATX LGA1700,Componentes,79.90,20
+Placa Base MSI PRO Z790-P WIFI ATX LGA1700 DDR5,Componentes,199.00,11
+Memoria RAM Corsair Vengeance RGB Pro DDR4 32GB (2x16GB) 3600MHz,Componentes,84.90,16
+Memoria RAM G.Skill Ripjaws V DDR4 16GB (2x8GB) 3200MHz,Componentes,38.90,24
+Memoria RAM Crucial Pro DDR5 32GB (2x16GB) 5600MHz,Componentes,104.90,15
+Memoria RAM Kingston ValueRAM DDR4 8GB 3200MHz Desktop,Componentes,19.90,30
+Tarjeta Grafica MSI GeForce RTX 4060 Ti VENTUS 2X 8GB,Componentes,389.00,12
+Tarjeta Grafica Gigabyte Radeon RX 7600 Gaming OC 8GB,Componentes,269.00,14
+Tarjeta Grafica ASUS Phoenix GeForce GTX 1650 OC 4GB,Componentes,149.00,15
+Fuente Alimentacion Cooler Master MWE Bronze 650W V2,Componentes,62.90,18
+Fuente Alimentacion EVGA 600 W1 600W 80 Plus Blanca,Componentes,48.90,20
+Fuente Alimentacion Gigabyte P750GM 750W 80 Plus Gold Modular,Componentes,84.90,13
+Caja PC Corsair 4000D Airflow Cristal Templado Negra,Componentes,89.90,14
+Caja PC Tempest Spook RGB ATX Negra,Componentes,36.90,19
+Caja PC Aerocool CS-107 Micro-ATX Compacta Negra,Componentes,31.90,22
+Disipador CPU Noctua NH-U12S Redux 120mm,Componentes,54.90,14
+Disipador CPU Be Quiet Pure Rock 2 Black,Componentes,39.90,17
+Ventilador Caja Corsair AF120 LED Blanco 120mm,Componentes,12.90,32
+Pasta Termica Cooler Master MasterGel Pro V2 4g,Componentes,8.50,40
+Tarjeta Capturadora Video PCIe Elgato Game Capture 4K60 Pro,Componentes,219.00,11
+Tarjeta Sonido Interna Creative Sound Blaster Audigy FX PCIe,Componentes,39.90,15
+SSD Crucial P3 Plus 1TB M.2 NVMe PCIe 4.0,Almacenamiento,64.90,25
+SSD WD Black SN770 1TB M.2 NVMe PCIe 4.0 Gaming,Almacenamiento,74.90,20
+SSD Samsung 870 EVO 500GB 2.5" SATA3,Almacenamiento,52.90,22
+SSD Samsung 870 EVO 1TB 2.5" SATA3,Almacenamiento,84.90,18
+SSD Kingston KC600 512GB 2.5" SATA3,Almacenamiento,49.90,19
+Disco Duro Interno Seagate IronWolf 4TB 3.5" NAS,Almacenamiento,114.90,13
+Disco Duro Interno Toshiba P300 2TB 3.5" SATA3,Almacenamiento,59.90,16
+Disco Duro Interno WD Red Plus 2TB 3.5" NAS,Almacenamiento,79.90,14
+Adaptador M.2 NVMe a PCIe x4 con Disipador Aluminio,Almacenamiento,14.90,24
+Disco Duro Externo Seagate Expansion Portable 1TB USB 3.0,Almacenamiento Externo,54.90,22
+Disco Duro Externo Seagate Expansion Portable 2TB USB 3.0,Almacenamiento Externo,72.90,19
+Disco Duro Externo WD My Passport 2TB Azul USB 3.2,Almacenamiento Externo,79.90,16
+SSD Externo Crucial X6 1TB USB-C Portatil,Almacenamiento Externo,84.90,15
+SSD Externo Kingston XS1000 1TB USB 3.2 Gen 2 Negro,Almacenamiento Externo,79.90,17
+Pendrive SanDisk Cruzer Blade 32GB USB 2.0,Almacenamiento Externo,5.50,55
+Pendrive SanDisk Cruzer Blade 64GB USB 2.0,Almacenamiento Externo,7.50,50
+Pendrive Kingston DataTraveler Kyson 128GB Metalico USB 3.2,Almacenamiento Externo,14.90,35
+Pendrive Samsung BAR Plus 64GB USB 3.1 Plata,Almacenamiento Externo,12.90,30
+Tarjeta Memoria Kingston Canvas Go Plus microSDXC 128GB,Almacenamiento Externo,16.90,32
+Tarjeta Memoria SanDisk Extreme PRO SDXC 64GB V30,Almacenamiento Externo,17.90,26
+Estacion Clonadora Discos Duros Dual SATA 2.5" y 3.5" USB 3.0,Almacenamiento Externo,29.90,15
+Carcasa Externa M.2 NVMe a USB-C 3.2 Aluminio,Almacenamiento Externo,19.90,24
+Raton Inalambrico Logitech M220 Silent Gris,Perifericos,16.90,34
+Raton Inalambrico Logitech MX Master 3S Grafito,Perifericos,99.90,12
+Raton Gaming Corsair Harpoon RGB Pro 12000DPI,Perifericos,24.90,20
+Raton Gaming Razer Viper Mini Ultraligero Negro,Perifericos,34.90,18
+Raton Optico Kensington Pro Fit USB Negro,Perifericos,11.90,28
+Teclado Inalambrico Logitech K380 Multi-Dispositivo Gris,Perifericos,39.90,18
+Teclado Mecanico Keychron C3 Pro Retroiluminado Switch Red,Perifericos,59.90,14
+Teclado Mecanico Corsair K55 RGB PRO Membrana Gaming,Perifericos,49.90,15
+Teclado Numerico USB Inalambrico Slim Negro,Perifericos,12.90,25
+Combo Teclado y Raton Cherry Stream Desktop Inalambrico,Perifericos,44.90,16
+Combo Teclado y Raton Gaming Krom Kernel TKL RGB,Perifericos,39.90,14
+Auriculares Inalambricos Logitech Zone Vibe 100 Grafito,Perifericos,89.90,12
+Auriculares Gaming Razer BlackShark V2 X Negro,Perifericos,49.90,16
+Auriculares Gaming Corsair HS55 Stereo Carbon,Perifericos,44.90,15
+Altavoces Logitech Z207 2.0 Bluetooth Negros,Perifericos,49.90,14
+Altavoces Trust Arys 2.0 Compactos USB Negros,Perifericos,16.90,24
+Webcam FullHD 1080p con Tapa Privacidad y Anillo Luz,Perifericos,26.90,22
+Microfono Streaming HyperX SoloCast USB Negro,Perifericos,54.90,13
+Presentador Inalambrico Logitech R400 Puntero Laser,Perifericos,32.90,18
+Lector Codigo Barras Laser USB con Soporte Manos Libres,Perifericos,34.90,15
+Impresora Multifuncion Canon PIXMA TS3550i WiFi Negra,Impresion,49.90,14
+Impresora Multifuncion HP Smart Tank 5105 Depositos Tinta,Impresion,169.00,11
+Impresora Termica Tickets POS 80mm USB Corte Automatico,Impresion,69.90,13
+Escaner Documentos Portatil Brother DS-640 USB,Impresion,119.00,12
+Cartucho Tinta Original Canon PG-545 Negro,Consumibles,16.90,28
+Cartucho Tinta Original Canon CL-546 Tricolor,Consumibles,21.90,24
+Cartucho Tinta Original HP 301 Negro,Consumibles,18.90,25
+Cartucho Tinta Original HP 301 Tricolor,Consumibles,21.50,22
+Cartucho Tinta Compatible Epson 603XL Pack 4 Colores,Consumibles,13.90,35
+Toner Original HP 142A (W1420A) Negro,Consumibles,54.90,14
+Toner Compatible Brother TN-2320 Negro Alta Capacidad,Consumibles,19.90,26
+Toner Compatible Samsung MLT-D111S Negro,Consumibles,18.50,20
+Tambor Imagen Compatible Brother DR-2400 Negro,Consumibles,24.90,16
+Papel Fotografico Brillo A4 200g Paquete 50 Hojas,Consumibles,9.90,30
+Bobina Papel Termico 80x80mm Pack 10 Rollos,Consumibles,14.90,25
+Router WiFi 6 ASUS RT-AX1800U Doble Banda AX1800,Redes,69.90,14
+Punto Acceso WiFi TP-Link EAP225 Omada AC1350 Techo,Redes,64.90,12
+Repetidor WiFi Mercusys ME30 AC1200 Enchufe Pared,Redes,21.90,24
+Switch No Gestionable Netgear GS305 5 Puertos Gigabit Metal,Redes,18.90,22
+Switch PoE TP-Link TL-SG1005P 5 Puertos Gigabit (4 PoE+),Redes,44.90,15
+Tarjeta Red PCIe Gigabit Ethernet TP-Link TG-3468,Redes,12.90,26
+Adaptador USB WiFi Nano TP-Link Archer T2U AC600,Redes,14.90,28
+Adaptador PLC TP-Link TL-PA4010 KIT Powerline AV600,Redes,34.90,16
+Cable Red Bobina 100m UTP Cat6 Rigido Gris,Redes,39.90,12
+Bolsa 100 Conectores RJ45 Cat6 Transparentes,Redes,8.90,35
+Crimpadora Profesional RJ45 RJ11 con Pelacables,Redes,14.90,20
+Tester Comprobador Cables Red RJ45 y RJ11,Redes,11.90,22
+Cable Red Latiguillo RJ45 Cat6 UTP 0.5m Azul,Cables y Adaptadores,2.50,60
+Cable Red Latiguillo RJ45 Cat6 UTP 2m Negro,Cables y Adaptadores,3.90,55
+Cable Red Latiguillo RJ45 Cat6 UTP 5m Gris,Cables y Adaptadores,5.90,40
+Cable Red Latiguillo RJ45 Cat6 UTP 15m Blanco,Cables y Adaptadores,11.90,25
+Cable HDMI 2.0 4K 60Hz 3m Negro,Cables y Adaptadores,8.90,38
+Cable HDMI 2.0 4K 60Hz 5m Negro,Cables y Adaptadores,11.90,28
+Cable Mini HDMI a HDMI 1.5m Dorado,Cables y Adaptadores,7.90,22
+Cable DisplayPort a HDMI 1.8m Unidireccional,Cables y Adaptadores,9.90,25
+Cable VGA Macho-Macho 1.8m con Filtros Ferrita,Cables y Adaptadores,6.50,30
+Adaptador DisplayPort a VGA Activo Negro,Cables y Adaptadores,10.90,24
