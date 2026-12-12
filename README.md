@@ -1,16 +1,64 @@
-# SISTEMA DE GESTION DE INVENTARIO
-Software diseñado para registrar y supervisar en tiempo real todos los productos y materias primas que entran, se almacenan o salen de una empresa. El flujo de trabajo se consigue con scripts de bash que interactuan entre ellos y con una base de datos PSQL que estructura las tablas en las que se guardan los datos de referencia. Se realizan las consultas necesarias para devolver resultados de: valoracion de inventario, stock por producto, por categoria, stock minimo para alarma de reposicion, gestion de actualizacion de stock tras reposicion, gestion de venta con actualizacion automatica de stock. Dispone ademas del archivo products.csv y un programa capaz de borrar y restaurar los datos de registro de la base a una imagen de dicho archivo.
+# Sistema de Gestión de Inventario
 
-## ESTRUCTURA DE PROYECTO
-- `products.csv`: Archivo que guarda los datos de cada producto tabulados por comas. En un caso practico contendria la lista completa de inventario con nombre de producto, nombre de categoria, unidades de stock en el momento inicial y precio
-- `insert_data.sh`: Programa bash que interactua con PSQL en la base de datos dedicada. Borra las tablas de datos en caso que existan y crea unas nuevas tablas limpias en las que inserta los datos del archivo .csv, cogiendo cada fila como un registro y cada dato tabulado de la fila como el elemento de un campo de la tabla.
-- `queries.sh`: Programa bash que interactua con PSQL en la base de datos dedicada. Reporta a la pantalla terminal bash un resumen clave de almacen, que contiene los datos: Total de productos en catalogo, valor total de inventario, stock por categoria, alarma de reposicion para productos con bajo stock
-- `restock.sh`: Programa bash que interactua con PSQL en la base de datos dedicada. Utilidad para actualizar la base de datos con el nuevo stock tras un trabajo de reposicion de productos. Cuenta con funcion de busqueda interactiva de productos, devolviendo una lista de coincidencias por patron de busqueda, para que el usuario elija una opcion. Devuelve el valor de actualizacion de stock con un mensaje en la terminal bash.
-- `sell.sh`: Programa bash que interactua con PSQL en la base de datos dedicada. Utilidad para registrar una venta y actualizar la base de datos con el valor correspondiente. Comprueba si existe el producto, si hay stock disponible para atender a la demanda, ofrece una lista de opciones que coinciden con el patron de busqueda para que el usuario elija una, descuenta la cantidad vendida del stock de almacen y devuelve a la terminal bash un mensaje con la confirmacion de la venta y con el stock actualizado.
-- `batch_sell.sh`: Programa bash que interactúa con PSQL en la base de datos dedicada para gestionar ventas múltiples mediante un carrito de compra. Permite buscar productos de forma interactiva con menú numérico de coincidencias, controla el stock disponible en tiempo real descontando las unidades ya reservadas en el carrito actual, calcula los subtotales y el total con decimales mediante `awk`, y muestra un resumen previo antes de confirmar la operación y descontar cada artículo del stock en PostgreSQL.
-- `menu.sh`: Script de menú para la interacción con funciones de consulta, reabastecimiento, venta rápida y venta múltiple (carrito). Muestra un menú con las opciones mencionadas, y ejecuta el script correspondiente según la opción seleccionada. El script que se ejecuta corre en un flujo normal hasta su conclusión, momento en que `menu.sh` vuelve a mostrar el menú de interacción para que el usuario decida si procede continuar con el trabajo o salir del programa.
+Aplicación de consola desarrollada en **Bash** y **PostgreSQL** para controlar en tiempo real el flujo de mercancías de un almacén. Permite cargar catálogos desde CSV, consultar valoraciones y alertas de stock bajo, reabastecer unidades y gestionar tanto ventas individuales como carritos de compra múltiples con actualización automática en base de datos.
+
+---
+
+## Estructura del Proyecto
+
+### Datos y Respaldo
+- `products.csv`: Archivo delimitado por comas con el inventario inicial (nombre, categoría, unidades en stock y precio unitario).
+- `backup.sql`: Volcado SQL con la estructura y datos de la base de datos para restauraciones rápidas.
+
+### Scripts de Gestión
+- `insert_data.sh`: Reinicia las tablas en PostgreSQL e importa los registros desde `products.csv`.
+- `queries.sh`: Muestra métricas clave en terminal: catálogo total, valoración económica, desglose por categoría y alertas de reposición.
+- `restock.sh`: Busca coincidencias en el inventario para sumar nuevas entradas de mercancía.
+- `sell.sh`: Procesa ventas unitarias rápidas validando existencias y descontando el stock al instante.
+- `batch_sell.sh`: Gestiona un carrito de compra múltiple con reserva temporal de stock, cálculo decimal con `awk`, ticket detallado y confirmación antes de actualizar PostgreSQL.
+- `menu.sh`: Interfaz principal que centraliza todas las operaciones en un bucle interactivo.
+
+---
+
 ## Requisitos
-Para la correcta ejecucion de la aplicacion se necesita PostgreSQL, Bash (o Git Bash en Windows) y permisos de ejecución en los scripts (`chmod +x *.sh`).
 
-## Uso
-Para un funcionamiento correcto es necesario cargar los datos precisos en la base de datos, por ejemplo elaborando el archivo `products.csv` y luego ejecutando en la terminal bash el script `insert_data.sh`. Una vez que la base de datos esta documentada podemos hacer uso de todas las funciones de la aplicacion desde el menu que muestra el script `menu.sh` al ejecutarlo en la terminal bash.
+- **PostgreSQL** instalado y en ejecución.
+- **Bash** (o **Git Bash** en Windows).
+- Permisos de ejecución en los scripts locales.
+
+---
+
+## Instalación y Uso
+
+1. **Conceder permisos de ejecución** a todos los scripts:
+   ```bash
+   chmod +x *.sh
+   ```
+
+2. **Inicializar la base de datos** cargando el catálogo desde `products.csv`:
+   ```bash
+   ./insert_data.sh
+   ```
+
+3. **Arrancar el programa** desde el menú principal:
+   ```bash
+   ./menu.sh
+   ```
+
+---
+
+## Ejemplo de Salida (Carrito de Compra)
+
+```text
+==========================================
+           RESUMEN DEL CARRITO            
+==========================================
+1. Tarjeta Grafica Gigabyte Radeon RX 7600 | Cant: 2 x 269.00 € = 538.00 €
+2. Ventilador Caja Corsair AF120 LED 120mm   | Cant: 2 x 12.90 €  = 25.80 €
+------------------------------------------
+TOTAL A PAGAR: 563.80 €
+==========================================
+
+¿Desea confirmar y procesar esta venta? (s/n): s
+¡Venta completada con éxito!
+```
